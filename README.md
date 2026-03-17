@@ -1,1 +1,1 @@
-# odin-recipes
+# About 8 years ago, I worked as a junior back-end developer with Ruby on Rails. I'm currently refreshing my memory about it because I hope to become a web developer specializing in Ruby on Rails.
